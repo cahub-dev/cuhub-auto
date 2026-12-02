@@ -36,7 +36,7 @@ function Home(): React.JSX.Element {
 			<EquipmentCategories />
 			<BenefitsBlock
 				copy={t.home.benefitsA}
-				image="/equipment/wheel-loaders/develon-sd300-2.webp"
+				image="/equipment/wheel-loaders/develon-dl380-2.webp"
 			/>
 			<div className="mt-12 md:mt-16">
 				<TrustedPartners />

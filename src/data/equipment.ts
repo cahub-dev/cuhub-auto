@@ -218,12 +218,9 @@ export const EQUIPMENT: Equipment[] = [
 				pt: "Preparação de alimentação do moinho",
 			},
 		],
-		image: "/equipment/crushers/cone-crusher-1.webp",
+		image: "/equipment/crushers/cone-crusher-2.webp",
 		cutout: "/equipment/crushers/cone-crusher-cutout.webp",
-		gallery: [
-			"/equipment/crushers/cone-crusher-1.webp",
-			"/equipment/crushers/cone-crusher-2.webp",
-		],
+		gallery: ["/equipment/crushers/cone-crusher-2.webp"],
 	},
 	{
 		id: "develon-excavator",
@@ -279,12 +276,12 @@ export const EQUIPMENT: Equipment[] = [
 		id: "develon-loader",
 		categoryId: "wheel-loaders",
 		name: {
-			en: "Develon SD300 Wheel Loader",
-			pt: "Pá Carregadora Develon SD300",
+			en: "Develon DL380 Wheel Loader",
+			pt: "Pá Carregadora Develon DL380",
 		},
 		summary: {
-			en: "3-tonne wheel loader for stockpiles, loading and site clean-up.",
-			pt: "Pá carregadora de 3 toneladas para pilhas, carregamento e limpeza de obra.",
+			en: "20-tonne class wheel loader for stockpiles, truck loading and crusher feeding.",
+			pt: "Pá carregadora da classe de 20 toneladas para pilhas, carregamento de camiões e alimentação de britadores.",
 		},
 		description: {
 			en: "A versatile wheel loader for loading trucks, feeding crushers and managing stockpiles. It moves fast between work areas on varied terrain.",
@@ -292,13 +289,13 @@ export const EQUIPMENT: Equipment[] = [
 		},
 		specs: [
 			{
-				label: { en: "Rated load", pt: "Carga nominal" },
-				value: "3 t",
+				label: { en: "Operating weight", pt: "Peso operacional" },
+				value: "≈ 20 t",
 				icon: Weight,
 			},
 			{
 				label: { en: "Bucket", pt: "Balde" },
-				value: "≈ 1.8 m³",
+				value: "≈ 3.7 m³",
 				icon: Box,
 			},
 			{
@@ -317,12 +314,12 @@ export const EQUIPMENT: Equipment[] = [
 			{ en: "Stockpile management", pt: "Gestão de pilhas" },
 			{ en: "Truck loading", pt: "Carregamento de camiões" },
 		],
-		image: "/equipment/wheel-loaders/develon-sd300-1.webp",
-		cutout: "/equipment/wheel-loaders/develon-sd300-cutout.webp",
+		image: "/equipment/wheel-loaders/develon-dl380-1.webp",
+		cutout: "/equipment/wheel-loaders/develon-dl380-cutout.webp",
 		gallery: [
-			"/equipment/wheel-loaders/develon-sd300-1.webp",
-			"/equipment/wheel-loaders/develon-sd300-2.webp",
-			"/equipment/wheel-loaders/develon-sd300-3.webp",
+			"/equipment/wheel-loaders/develon-dl380-1.webp",
+			"/equipment/wheel-loaders/develon-dl380-2.webp",
+			"/equipment/wheel-loaders/develon-dl380-3.webp",
 		],
 	},
 	{

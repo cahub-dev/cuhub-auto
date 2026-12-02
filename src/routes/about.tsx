@@ -34,7 +34,7 @@ function AboutPage() {
 			<TrustedPartners />
 			<AboutSplit />
 			<AboutIndustries />
-			<StatsBand image="/equipment/wheel-loaders/develon-sd300-3.webp" />
+			<StatsBand image="/equipment/wheel-loaders/develon-dl380-3.webp" />
 		</div>
 	);
 }
